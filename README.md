@@ -1,114 +1,61 @@
 <div align="center">
 
-# 👋 Hi, I'm Eslam Ashraf
+# Eslam Ashraf
 
-### Backend Developer · C#/.NET
+### Backend Developer · C# / .NET
 
-📍 Cairo, Egypt
+Cairo, Egypt
 
 [![GitHub followers](https://img.shields.io/github/followers/SENESO?style=social)](https://github.com/SENESO)
-[![GitHub stars](https://img.shields.io/github/stars/SENESO?style=social)](https://github.com/SENESO)
-
----
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/es07)
+[![X](https://img.shields.io/badge/X-%23000000.svg?style=flat&logo=x&logoColor=white)](https://x.com/iodz36)
+[![Email](https://img.shields.io/badge/Email-D14836.svg?style=flat&logo=gmail&logoColor=white)](mailto:ElmistRo@outlook.com)
 
 </div>
 
-## 🧑‍💻 About Me
+## About
 
-I'm a software engineer who enjoys building **real, working products** — from full-stack web applications to low-level programming fundamentals. I focus on clean architecture, solid engineering practices, and shipping things that actually solve problems.
+I build backend systems in C#/.NET, from payment and e-invoicing SDKs to storage engines and servers written from scratch. I care about clean architecture, tests that run in CI, and being explicit about what a system does and does not guarantee.
 
-- 📦 Published **9 .NET SDKs on NuGet** — real libraries with tests, CI, and docs
-- 🔭 Currently exploring **real-time collaboration** and **full-stack architecture**
-- 🌱 Always learning — deep-diving into C#/.NET and backend engineering
-- 🎯 Strong foundation in **OOP, data structures, and algorithms**
-- 💬 Ask me about **C#, .NET, and building web apps from scratch**
+- Published 9 .NET SDKs on [NuGet](https://www.nuget.org/profiles/iodz36), each with unit tests, GitHub Actions CI and docs
+- Building infrastructure from first principles: message queue, Redis- and Memcached-compatible servers, LSM-tree storage, durable execution
+- Contributing fixes upstream to open source .NET projects such as [DapperAOT](https://github.com/DapperLib/DapperAOT/pull/240)
+- Based in Cairo, working with C#, .NET, SQL Server, PHP and JavaScript
 
----
+## Systems projects
 
-## 📦 Published .NET SDKs
+| Project | What it is |
+|---|---|
+| [message-queue-csharp](https://github.com/SENESO/message-queue-csharp) | Kafka-style message queue: segmented append-only log with CRC-checked records, partitions, consumer groups, torn-write recovery, binary TCP protocol |
+| [redis-csharp](https://github.com/SENESO/redis-csharp) | Redis-compatible server: RESP2, core data types, MULTI/EXEC, pub/sub, snapshot and AOF persistence with crash recovery |
+| [lsm-storage-engine](https://github.com/SENESO/lsm-storage-engine) | LSM-tree storage engine: WAL with CRC recovery, SSTables with bloom filters, compaction, crash-simulation tests |
+| [memcached-csharp](https://github.com/SENESO/memcached-csharp) | Memcached-compatible server: full text protocol, LRU-bounded expiring store, System.IO.Pipelines sessions |
+| [durable-execution-dotnet](https://github.com/SENESO/durable-execution-dotnet) | Durable execution for .NET: write long-running processes as ordinary C#, with a sealed history log and deterministic replay |
+| [spaced-repetition-trainer](https://github.com/SENESO/spaced-repetition-trainer) | Flashcard trainer with SM-2 scheduling, decks, review sessions and statistics |
 
-
-
-
-Real, tested libraries on [NuGet](https://www.nuget.org/profiles/iodz36) — each with unit tests, GitHub Actions CI, and documentation.
+## .NET SDKs
 
 | Package | What it does |
 |---|---|
-| [![NuGet](https://img.shields.io/nuget/v/WhatsAppCloud.Net)](https://www.nuget.org/packages/WhatsAppCloud.Net) **[WhatsAppCloud.Net](https://github.com/SENESO/WhatsAppCloud.Net)** | .NET SDK for Meta's WhatsApp Business Cloud API — messages, templates, media, interactive buttons/lists, webhooks, HMAC validation |
-| [![NuGet](https://img.shields.io/nuget/v/SENESO.Paymob.Net)](https://www.nuget.org/packages/SENESO.Paymob.Net) **[SENESO.Paymob.Net](https://github.com/SENESO/Paymob.Net)** | .NET SDK for Paymob (Egypt) — checkout, HMAC-SHA512 callbacks, refund/void/capture, Intention API, ASP.NET Core DI |
-| [![NuGet](https://img.shields.io/nuget/v/Fawry.Net)](https://www.nuget.org/packages/Fawry.Net) **[Fawry.Net](https://github.com/SENESO/Fawry.Net)** | .NET SDK for Fawry payments — charge (Pay-at-Fawry, cards, mobile wallets), authorize/capture, callback signature verification |
-| [![NuGet](https://img.shields.io/nuget/v/Zatca.Net)](https://www.nuget.org/packages/Zatca.Net) **[Zatca.Net](https://github.com/SENESO/Zatca.Net)** | .NET SDK for Saudi ZATCA (Fatoora) e-invoicing — TLV/QR generation, hashing, ECDSA signing primitives |
-| [![NuGet](https://img.shields.io/nuget/v/EtaInvoice.Net)](https://www.nuget.org/packages/EtaInvoice.Net) **[EtaInvoice.Net](https://github.com/SENESO/EtaInvoice.Net)** | .NET SDK for Egypt's ETA e-invoicing — document submission, search, validation, typed API errors |
-| [![NuGet](https://img.shields.io/nuget/v/EgyptId.Net)](https://www.nuget.org/packages/EgyptId.Net) **[EgyptId.Net](https://github.com/SENESO/EgyptId.Net)** | Egyptian utilities — national ID parsing, mobile/carrier detection, landline area codes, Arabic text normalization |
+| [![NuGet](https://img.shields.io/nuget/v/WhatsAppCloud.Net)](https://www.nuget.org/packages/WhatsAppCloud.Net) [WhatsAppCloud.Net](https://github.com/SENESO/WhatsAppCloud.Net) | Meta WhatsApp Business Cloud API: messages, templates, media, interactive messages, webhooks with HMAC validation |
+| [![NuGet](https://img.shields.io/nuget/v/SENESO.Paymob.Net)](https://www.nuget.org/packages/SENESO.Paymob.Net) [SENESO.Paymob.Net](https://github.com/SENESO/Paymob.Net) | Paymob (Egypt): checkout, HMAC-SHA512 callbacks, refund/void/capture, Intention API, ASP.NET Core DI |
+| [![NuGet](https://img.shields.io/nuget/v/Fawry.Net)](https://www.nuget.org/packages/Fawry.Net) [Fawry.Net](https://github.com/SENESO/Fawry.Net) | Fawry payments: charge, authorize/capture, callback signature verification |
+| [![NuGet](https://img.shields.io/nuget/v/Zatca.Net)](https://www.nuget.org/packages/Zatca.Net) [Zatca.Net](https://github.com/SENESO/Zatca.Net) | Saudi ZATCA (Fatoora) e-invoicing: TLV/QR generation, hashing, ECDSA signing |
+| [![NuGet](https://img.shields.io/nuget/v/EtaInvoice.Net)](https://www.nuget.org/packages/EtaInvoice.Net) [EtaInvoice.Net](https://github.com/SENESO/EtaInvoice.Net) | Egypt ETA e-invoicing: document submission, search, validation, typed API errors |
+| [![NuGet](https://img.shields.io/nuget/v/EgyptId.Net)](https://www.nuget.org/packages/EgyptId.Net) [EgyptId.Net](https://github.com/SENESO/EgyptId.Net) | National ID parsing, mobile and carrier detection, Arabic text normalization |
 
-```bash
-dotnet add package WhatsAppCloud.Net
-dotnet add package SENESO.Paymob.Net
-dotnet add package Fawry.Net
-dotnet add package Zatca.Net
-dotnet add package EtaInvoice.Net
-dotnet add package EgyptId.Net
-```
+More: [Bosta.Net](https://github.com/SENESO/Bosta.Net) (shipping), [Geidea.Net](https://github.com/SENESO/Geidea.Net) and [TapPayments.Net](https://github.com/SENESO/TapPayments.Net) (payment gateways).
 
----
+## Tech
 
-## 🛠️ Tech Stack
+![C#](https://img.shields.io/badge/C%23-%23239120.svg?style=flat-square&logo=csharp&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-%235C2D91.svg?style=flat-square&logo=.net&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL_Server-%23CC2927.svg?style=flat-square&logo=microsoftsqlserver&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-%23777BB4.svg?style=flat-square&logo=php&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-%23F7DF1E.svg?style=flat-square&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-%2320232a.svg?style=flat-square&logo=react&logoColor=%2361DAFB)
+![Git](https://img.shields.io/badge/Git-%23F05033.svg?style=flat-square&logo=git&logoColor=white)
 
-![C#](https://img.shields.io/badge/C%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-%235C2D91.svg?style=for-the-badge&logo=.net&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-%23F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![HTML5](https://img.shields.io/badge/HTML5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
+## Contact
 
-![CSS3](https://img.shields.io/badge/CSS3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-%234479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
-![SQL Server](https://img.shields.io/badge/SQL_Server-%23CC2927.svg?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
-![Git](https://img.shields.io/badge/Git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-
----
-
-
-
-
-## 🚀 Featured Projects
-
-**The .NET SDK collection** — nine MIT-licensed libraries on [NuGet](https://www.nuget.org/profiles/iodz36), each with unit tests and GitHub Actions CI:
-
-- 📱 [WhatsAppCloud.Net](https://github.com/SENESO/WhatsAppCloud.Net) — SDK for Meta's WhatsApp Business Cloud API
-- 💳 [SENESO.Paymob.Net](https://github.com/SENESO/Paymob.Net) — SDK for the Paymob payment gateway
-- 💳 [Fawry.Net](https://github.com/SENESO/Fawry.Net) — SDK for Fawry payments
-- 🧾 [Zatca.Net](https://github.com/SENESO/Zatca.Net) — SDK for Saudi ZATCA (Fatoora) e-invoicing
-- 🧾 [EtaInvoice.Net](https://github.com/SENESO/EtaInvoice.Net) — SDK for Egypt's ETA e-invoicing
-- 🪪 [EgyptId.Net](https://github.com/SENESO/EgyptId.Net) — Egyptian utilities: national ID parsing, phone/carrier detection, Arabic text tools
-
-**Also:** [notion-clone](https://github.com/SENESO/notion-clone) (real-time collaboration) · [Social-Media-Manager](https://github.com/SENESO/Social-Media-Manager) · [FluentEmail](https://github.com/SENESO/FluentEmail) revival (.NET 8 + Amazon SES) · [SpotX](https://github.com/SENESO/SpotX) · [Titan](https://github.com/SENESO/Titan)
-
-
-
-<div align="center">
-
-
-
-[![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=SENESO&layout=compact&theme=radical&hide_border=true)](https://github.com/SENESO)
-
-[![GitHub Streak](https://streak-stats.demolab.com/?user=SENESO&theme=radical&hide_border=true)](https://github.com/SENESO)</div></div>iv>
-
-</div>
-
-## 📫 Let's Connect
-
-<div align="center">
-
-[![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SENESO)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/es07)
-[![X](https://img.shields.io/badge/X-%23000000.svg?style=for-the-badge&logo=x&logoColor=white)](https://x.com/iodz36)
-[![Email](https://img.shields.io/badge/Email-D14836.svg?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ElmistRo@outlook.com)
-
-</div>
-
----
-
-<div align="center">
-<i>"First, solve the problem. Then, write the code."</i> — John Johnson
-</div>
+[LinkedIn](https://www.linkedin.com/in/es07) · [X](https://x.com/iodz36) · [ElmistRo@outlook.com](mailto:ElmistRo@outlook.com)
